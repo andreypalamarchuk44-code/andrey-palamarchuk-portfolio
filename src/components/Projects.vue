@@ -107,6 +107,7 @@ import p2 from '../assets/projects/p2.jpg'
 import p3 from '../assets/projects/p3.jpg'
 import p4 from '../assets/projects/p4.jpg'
 import p6 from '../assets/projects/p6.jpg'
+import p5 from '../assets/projects/p5.jpg'
 
 const props = defineProps({
   lang: {
@@ -247,6 +248,24 @@ const projects = [
         'Promo website with modern branding, smooth animations and premium presentation.',
     },
   },
+  {
+  slug: 'lucky-kayaks',
+  number: '06',
+  image: p5,
+  tech: ['React', 'Vite', 'SCSS', 'JavaScript'],
+  live: '',
+  github: '',
+ uk: {
+  title: 'Lucky Kayaks',
+  description:
+    'Преміальний лендинг для сервісу оренди каяків та SUP-дошок із кінематографічною Hero-секцією, сучасними анімаціями та повністю адаптивним дизайном.',
+},
+en: {
+  title: 'Lucky Kayaks',
+  description:
+    'A premium landing page for a kayak and SUP rental service featuring a cinematic hero section, modern animations, and a fully responsive design.',
+},
+},
 ]
 
 const t = computed(() => content[props.lang] || content.uk)
