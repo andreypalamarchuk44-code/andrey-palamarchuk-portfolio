@@ -253,7 +253,7 @@ const projects = [
   number: '06',
   image: p5,
   tech: ['React', 'Vite', 'SCSS', 'JavaScript'],
-  live: '',
+  link: 'https://lucky-kayaks.vercel.app/',
   github: '',
  uk: {
   title: 'Lucky Kayaks',
