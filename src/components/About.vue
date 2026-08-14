@@ -54,7 +54,8 @@
 
               <div class="code-line">
                 &nbsp;&nbsp;stack:
-                <span>["Vue", "Vite", "Css", "JavaScript"]</span>,
+                <span>["JavaScript", "Vue", "Vite", "Css", "React"]
+                </span>
               </div>
 
               <div class="code-line">

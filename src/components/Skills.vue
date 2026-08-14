@@ -73,8 +73,9 @@ const skills = [
   { name: 'Pinia', short: '🍍', color: 'pinia' },
   { name: 'GSAP', short: 'G', color: 'gsap' },
   { name: 'Git', icon: 'fa-brands fa-git-alt', color: 'git' },
-  { name: 'Figma', icon: 'fa-brands fa-figma', color: 'figma' },
-  { name: 'ESLint', icon: 'fa-solid fa-code', color: 'eslint' },
+  { name: 'React', icon: 'fa-brands fa-react', color: 'rgb(42, 145, 145)' },
+  { name: 'Vercel', icon: 'fa-solid fa-square-caret-up', color: 'rgb(8, 8, 9)' },
+
 ]
 
 const t = computed(() => content[props.lang] || content.uk)
